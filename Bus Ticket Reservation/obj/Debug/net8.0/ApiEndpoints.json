@@ -1,0 +1,96 @@
+[
+  {
+    "ContainingType": "Bus_Ticket_Reservation.Controllers.BookingController",
+    "Method": "BookingSeat",
+    "RelativePath": "api/Booking/BookSeats",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "bookingDto",
+        "Type": "Bus_Ticket_Reservation.Request.BookingDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bus_Ticket_Reservation.Controllers.BusController",
+    "Method": "CreateBus",
+    "RelativePath": "api/Bus/CreateBus",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "busDto",
+        "Type": "Bus_Ticket_Reservation.Request.BusDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bus_Ticket_Reservation.Controllers.BusController",
+    "Method": "GetAllBuses",
+    "RelativePath": "api/Bus/GetAllBus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Bus_Ticket_Reservation.Models.Bus, Bus Ticket Reservation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Bus_Ticket_Reservation.Controllers.TicketController",
+    "Method": "GenerateTicket",
+    "RelativePath": "api/Ticket/generateTicket",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ticketDto",
+        "Type": "Bus_Ticket_Reservation.Request.TicketDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bus_Ticket_Reservation.Controllers.TicketController",
+    "Method": "GetTicketById",
+    "RelativePath": "api/Ticket/GetTicketById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Bus_Ticket_Reservation.Models.Ticket",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
